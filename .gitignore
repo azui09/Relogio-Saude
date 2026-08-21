@@ -1,0 +1,30 @@
+# Ambiente
+.env
+*.env.local
+
+#Java / Spring Boot
+backend-core/target/
+backend-core/.mvn/
+*.class
+
+# Python / FastAPI
+data-service/__pycache__/
+data-service/*.pyc
+data-service/venv
+data-service/.venv
+
+# React Native / Node 
+mobile-app/node_modules/
+mobile-app/.expo/
+mobile-app/android/app/build/
+mobile-app/ios/build/
+
+# C
+firmware-ble/*.o
+firmware-ble/*.out
+firmware-ble/build/
+
+# Editor / SO
+.vscode/
+.idea/
+.DS_Store
